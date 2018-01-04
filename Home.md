@@ -7,6 +7,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### General
 
+* [Loading of setting on modified phpDesktop](Loading-of-settings)
 * [Settings](Settings)
 * [PHP frameworks support](PHP-frameworks-support)
 * [Source code protection](Source-code-protection)
