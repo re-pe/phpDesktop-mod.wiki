@@ -17,15 +17,15 @@ Folder where phpdesktop-chrome.exe is placed contains start.conf file:
 }
 ```
 
-File `_conf/app.conf` (<SubFolder>/<FileName>) contains:
+File `_conf/app.conf` (`<SubFolder>/<FileName>`) contains:
 ```
 	"Path"    : "_apps/Example",
 	"FileName": "app.conf"
 ```
 
-File `_apps/Example/_conf/app.conf` (<Path>/<SubFolder>/<FileName>) contains:
+File `_apps/Example/_conf/app.conf` (`<Path>/<SubFolder>/<FileName>`) contains:
 ```
 	"Settings": "settings.json"
 ```
 
-File `_apps/Example/_conf/settings.json` (<Path>/<SubFolder>/<FileName>) is the same as _settings.json_ file of original phpDesktop.
+File `_apps/Example/_conf/settings.json` (`<Path>/<SubFolder>/<FileName>`) is the same as _settings.json_ file of original phpDesktop.
