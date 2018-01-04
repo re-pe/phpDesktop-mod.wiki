@@ -9,6 +9,7 @@ and you can subscribe to daily summaries of forum posts to be sent via email.
 __All releases__  
 For all releases including Beta and Release Candidates see the [GitHub Releases](../releases) page.
 
+About downloading of modified phpdesktop see on here.
 
 ## Stable releases
 
