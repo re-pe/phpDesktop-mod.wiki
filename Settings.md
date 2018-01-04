@@ -1,4 +1,4 @@
-This page describes options that can be found in the "settings.json" file. The way the modified loads its settings are described on [Loading of Settings](Loading-of-Settings) page. 
+This page describes options that can be found in the "settings.json" file. The way the modified application loads its settings are described on [Loading of Settings](Loading-of-Settings) page. 
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
