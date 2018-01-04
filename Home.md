@@ -7,8 +7,8 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### General
 
-* [Loading of setting on modified phpDesktop](Loading-of-settings)
 * [Settings](Settings)
+* [Loading of settings on modified phpDesktop](Loading-of-settings)
 * [PHP frameworks support](PHP-frameworks-support)
 * [Source code protection](Source-code-protection)
 * [Using SQLite](Using-SQLite)
@@ -17,8 +17,8 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### Chrome
 
-* []()
 * [Download Chrome](Download-Chrome)
+* [Download Modified phpDesktop](Download-Modified-phpDesktop)
 * [Chrome settings](Chrome-settings)
 * [Javascript API](Javascript-API)
 * [Changelog Chrome](Changelog-Chrome)
